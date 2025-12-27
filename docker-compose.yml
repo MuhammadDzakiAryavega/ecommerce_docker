@@ -1,0 +1,20 @@
+services:
+  product-service:
+    build: ./product-services
+    ports:
+      - "3100:3000"
+
+  cart-service:
+    build: ./cart-services
+    ports:
+      - "8100:8000"
+
+  review-service:
+    build: ./review-services
+    ports:
+      - "5100:5002"
+
+  user-service:
+    build: ./user-services
+    ports:
+      - "4100:4000"
